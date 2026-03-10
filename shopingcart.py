@@ -1,6 +1,4 @@
-# Shopping Cart Program
 
-# Available products in the store
 products = {
     1: {"name": "Laptop", "price": 50000},
     2: {"name": "Mobile", "price": 20000},
@@ -9,17 +7,17 @@ products = {
     5: {"name": "Mouse", "price": 800}
 }
 
-# Cart dictionary
+
 cart = {}
 
-# Function to display products
+
 def display_products():
     print("\nAvailable Products")
     print("-------------------")
     for pid, details in products.items():
         print(pid, "-", details["name"], ": ₹", details["price"])
 
-# Function to add item to cart
+
 def add_to_cart():
     display_products()
     pid = int(input("Enter product ID to add: "))
@@ -35,7 +33,7 @@ def add_to_cart():
     else:
         print("Invalid product ID")
 
-# Function to remove item
+
 def remove_item():
     pid = int(input("Enter product ID to remove: "))
     
@@ -45,7 +43,7 @@ def remove_item():
     else:
         print("Item not in cart")
 
-# Function to update quantity
+
 def update_quantity():
     pid = int(input("Enter product ID: "))
     
@@ -56,7 +54,7 @@ def update_quantity():
     else:
         print("Item not in cart")
 
-# Function to view cart
+
 def view_cart():
     print("\nYour Cart")
     print("-------------------")
@@ -74,7 +72,7 @@ def view_cart():
     
     print("Total Amount: ₹", total)
 
-# Main program
+
 while True:
     print("\nShopping Cart Menu")
     print("1. View Products")
